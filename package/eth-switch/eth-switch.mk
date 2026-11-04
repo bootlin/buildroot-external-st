@@ -4,7 +4,7 @@
 #
 ################################################################################
 
-ETH_SWITCH_VERSION = 1.6.8
+ETH_SWITCH_VERSION = cc3610597153462dce3b207592354ef6c21d9bfe
 ETH_SWITCH_SITE = $(call github,STMicroelectronics,tttech-tsn-swch-content,$(ETH_SWITCH_VERSION))
 
 ETH_SWITCH_LICENCE = GPL-2.0+
